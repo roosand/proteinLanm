@@ -1,0 +1,57 @@
+{
+  "input_sha256": {
+    "R15_Lanmodulin_Validated_Results.xlsx": "71858027d3a36e2960c4c738d9e333ec0950ae3c822524c1212ba5bbf8901279",
+    "Frontiers_Lanmodulin_Tables.xlsx": "6eeacb8e27c7a8293d27caef137969088f65f5194881d96e614c25ef3574729c"
+  },
+  "source_sha256_cited_in_original_manuscript_tables": "208419a469211d2f2a04e8d5419c689cfe7aa17f9840e3b8e095c5bf627f9c36",
+  "cited_sha256_matches_supplied_assay_workbook": false,
+  "targets_blocks": {
+    "Pilot": 3,
+    "Confirm": 6,
+    "Holdout": 6
+  },
+  "empty_assembly_slots": {
+    "Confirm": 48
+  },
+  "empty_metal_slots": {
+    "Confirm": 24,
+    "Holdout": 12
+  },
+  "populated_reserve_rows": 0,
+  "distinct_assay_ids": 120,
+  "exp_prefix_assay_ids": 120,
+  "filled_numeric_assay_inputs": 696,
+  "qc_flags": {
+    "PASS": 480
+  },
+  "metal_concentrations_above_row_specific_loq": 192,
+  "total_metal_concentrations": 192,
+  "confirmatory_assembly_external_phosphate_mM": {
+    "Higher": {
+      "min": 4.92,
+      "max": 5.07,
+      "n": 24
+    },
+    "Low": {
+      "min": 0.095,
+      "max": 0.106,
+      "n": 24
+    }
+  },
+  "recorded_model_lock": {
+    "archive_accession": "EXP-SHA256-20261121-0001",
+    "locked": "2026-11-01T09:00:00",
+    "unblinded": "2026-11-20T14:00:00",
+    "timezone": "America/Los_Angeles",
+    "simple": "Simple-Model-v1.0",
+    "augmented": "Augmented-Model-v1.0"
+  },
+  "reconciliation_comparisons": 906,
+  "reconciliation_mismatches": 0,
+  "interpretation": [
+    "The outline reports that all 696 numeric assay inputs previously had SIM identifiers. The earlier workbook, underlying instrument records and culture crosswalk are absent.",
+    "The manuscript tables cite a different workbook fingerprint. Their numerical cells are checked against recalculations from the supplied assay workbook.",
+    "QC decisions were entered in the supplied workbook. Verification against original control measurements requires those records.",
+    "The recorded timestamps describe a single held-out sequence. The independent archive, fixed model specifications and blind key were unavailable."
+  ]
+}

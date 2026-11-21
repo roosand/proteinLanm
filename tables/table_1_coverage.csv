@@ -1,0 +1,5 @@
+Series,Block IDs,Blocks,Assembly records,Cellular metal records,Soluble metal records
+Pilot,P01–P03,3,24,6,6
+Confirmation,C01–C06,6,48,12,12
+S67T holdout,H01–H06,6,0,12,0
+All series,,15,72,30,18

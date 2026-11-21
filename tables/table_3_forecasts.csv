@@ -1,0 +1,3 @@
+Forecast model,Forecast (log₂ ratio),Forecast (fold),MAE (log₂ units),Direction correct (n/N)
+Simple,0.55,1.4640856959456254,0.6153000176423866,6/6
+Augmented,1.15,2.2191389441356897,0.03890355658598221,6/6

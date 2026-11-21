@@ -1,0 +1,10 @@
+Role,Paired contrast,Unit,Estimate,95% CI lower,95% CI upper
+Primary,WT compartment gap at low phosphate,pp,34.89430642083186,33.60667051275811,36.18194232890561
+Primary,"Cellular enrichment, double mutant / WT",fold,4.03327804593816,3.9717616563977205,4.095747228347224
+Secondary,WT compartment gap at higher phosphate,pp,13.09964735488366,12.61837972652399,13.580914983243328
+Secondary,WT change in compartment gap,pp,21.7946590659482,20.42071797858816,23.168600153308237
+Secondary,Double-mutant gap at low phosphate,pp,18.322100393841644,17.6048691434287,19.039331644254588
+Secondary,Double-mutant gap at higher phosphate,pp,9.17263476647502,8.235612368734877,10.109657164215164
+Secondary,Double-mutant change in gap,pp,9.149465627366625,7.839266215990711,10.45966503874254
+Secondary,"Soluble enrichment, double mutant / WT",fold,3.6053254987109087,3.410590690241499,3.8111790983440077
+Secondary,"Genotype enrichment ratio, cellular / soluble",fold,1.11870011386774,1.0465426934397055,1.1958326713403176
